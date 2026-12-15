@@ -1,0 +1,8 @@
+{
+  "android": {
+    "min_version_code": 16,
+    "latest_version_code": 16,
+    "required_message": "",
+    "available_message": ""
+  }
+}
