@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.devlaststudio.nwpolicescanner",
+      "sha256_cert_fingerprints": [
+        "20:24:76:31:FB:7C:AA:47:F1:01:4A:1F:C8:CE:9C:71:8F:A8:30:AC:78:B5:A2:2E:8B:9B:42:A5:26:25:C1:A9",
+        "17:15:96:26:AC:AD:86:AC:E3:1D:B2:5C:B2:F5:9E:59:29:58:34:58:F8:4F:48:14:C4:7F:7B:E3:0B:7F:05:D4"
+      ]
+    }
+  }
+]
