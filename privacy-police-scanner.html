@@ -194,7 +194,7 @@
                 <span>Police Scanner Live</span>
             </div>
             <h1 class="page-title" data-i18n="privacyTitle">Privacy Policy</h1>
-            <p class="page-subtitle">Last updated: November 7, 2026</p>
+            <p class="page-subtitle">Last updated: December 16, 2026</p>
         </div>
     </section>
 
@@ -209,7 +209,7 @@
                 </svg>
             </div>
             <h3>🔒 Privacy at a Glance</h3>
-            <p>Police Scanner Live needs no account and never asks for your name, email or phone number. Your favorites are saved on your device. To play a feed, the app connects to feed directory and audio streaming servers, and it shows ads through Google AdMob. These services process some device data as described below.</p>
+            <p>Police Scanner Live needs no account and never asks for your name, email or phone number. Your favorites, reminders and settings are saved on your device. To play a feed, the app connects to feed directory and audio streaming servers. It shows ads through Google AdMob, sells an optional Pro upgrade through Google Play, and uses Google Firebase for usage statistics and crash reports when you allow it. Location is used only if you tap "Near me". These services process some device data as described below.</p>
         </div>
 
         <div class="privacy-section">
@@ -218,22 +218,27 @@
         </div>
         <div class="privacy-section">
             <h2>What We Don't Collect</h2>
-            <p>We do not run our own user accounts, analytics or crash reporting. The app does not ask for or access:</p>
+            <p>We do not run our own user accounts. The app does not ask for or access:</p>
             <ul>
                 <li>Your name, email address, phone number or any other contact details</li>
-                <li>Your precise (GPS) location</li>
+                <li>Your precise (GPS) location – the app can only ask for approximate location, see below</li>
                 <li>Your contacts, photos, files, camera or microphone</li>
-                <li>Your payment details – the app has no purchases</li>
+                <li>Your payment details – purchases are handled entirely by Google Play</li>
             </ul>
         </div>
         <div class="privacy-section">
             <h2>Data Stored on Your Device</h2>
             <p>The following is stored locally on your device and is not sent to us:</p>
             <ul>
-                <li>Your favorite feeds</li>
+                <li>Your favorite feeds, recently played feeds and listening reminders</li>
+                <li>The US state you chose as your area, and your app settings</li>
                 <li>A cached list of feeds, so the app can load faster</li>
+                <li>If you turn on "Busy now" alerts: recent listener counts of the feeds being watched, used to notice when a feed gets unusually busy</li>
+                <li>The feeds shown in the home screen widget, if you add it</li>
+                <li>Whether you have Pro, and your privacy choices</li>
                 <li>Small app counters, such as how many feeds you have opened since the last full-screen ad, and when the app first opened and last asked for a review</li>
             </ul>
+            <p>Pro "Replay" keeps the last few minutes of the feed you are listening to in memory only. A clip file is written to the app's temporary storage when you open Replay, and is shared only if you choose "Share clip".</p>
             <p>Uninstalling the app or clearing its app data deletes this information.</p>
         </div>
         <div class="privacy-section">
@@ -258,6 +263,37 @@
             </ul>
         </div>
         <div class="privacy-section">
+            <h2>Usage Statistics and Crash Reports (Google Firebase)</h2>
+            <p>To find bugs and improve the app, we use Google Firebase Analytics and Firebase Crashlytics. When you allow it, they collect:</p>
+            <ul>
+                <li>App events, such as a feed starting or failing to play, how long you listen, screens opened, and features used (favorites, reminders, sleep timer, sharing, Pro)</li>
+                <li>Crash reports with technical details of the error</li>
+                <li>Device and app information such as model, operating system, language, app version and an app-instance ID</li>
+                <li>Approximate location derived from your IP address (country or region)</li>
+            </ul>
+            <p>These reports do not include your name or contact details. In the European Economic Area, the UK and Switzerland, collection only starts after you agree in the consent message; elsewhere it is on by default. Google processes this data for us under its <a class="inline-link" href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase privacy terms</a>; Analytics data is kept for up to 14 months.</p>
+        </div>
+        <div class="privacy-section">
+            <h2>Consent in the EEA, UK and Switzerland</h2>
+            <p>If you are in the European Economic Area, the UK or Switzerland, the app shows a consent message from Google's User Messaging Platform before ads or analytics start. You can change your choices at any time in Settings → Privacy choices.</p>
+        </div>
+        <div class="privacy-section">
+            <h2>Approximate Location ("Near me")</h2>
+            <p>Location is never used in the background and is off unless you tap "Near me". Then the app asks for approximate (coarse) location permission. Your approximate position is turned into a county and state by your device's geocoding service, which is provided by Google and may send the coordinates to Google for that lookup. The app uses the result to show nearby feeds and does not send your location to us or store your coordinates. If you choose "Set as my area", only the state name is saved on your device.</p>
+        </div>
+        <div class="privacy-section">
+            <h2>Notifications and Background Checks</h2>
+            <p>Reminders you set are scheduled on your device. If you turn on "Busy now" alerts, the app checks the public feed directory about every 30 minutes in the background to compare listener counts, and shows a notification when a feed in your area or favorites is unusually busy. These checks send the same kind of request as opening the feed list. You can turn alerts off in Settings.</p>
+        </div>
+        <div class="privacy-section">
+            <h2>Purchases (Google Play)</h2>
+            <p>Police Scanner Pro is sold through Google Play Billing. Google handles the payment and your payment details; we only receive confirmation of whether a Pro purchase or subscription is active, so the app can turn ads off. Subscriptions are managed in Google Play.</p>
+        </div>
+        <div class="privacy-section">
+            <h2>Sharing Feeds</h2>
+            <p>When you share a feed, the app creates a link to devlaststudio.com that contains only the feed number and name. Opening such a link on our website does not use cookies or analytics.</p>
+        </div>
+        <div class="privacy-section">
             <h2>Your Advertising Choices</h2>
             <p>You can reset or delete your advertising ID, or opt out of personalized ads, in your device settings (Android: Settings → Google → Ads). You can also manage ad personalization in your Google account.</p>
         </div>
@@ -271,12 +307,14 @@
             <ul>
                 <li>Internet and network state – to load feeds, play audio and load ads</li>
                 <li>Foreground service and wake lock – to keep audio playing while the screen is off or the app is in the background</li>
+                <li>Approximate location – only when you tap "Near me"</li>
+                <li>Notifications, exact alarms and start at boot – for reminders and "Busy now" alerts you turn on, and to keep reminders after a restart</li>
                 <li>Advertising ID and ad services permissions – added by the Google Mobile Ads SDK</li>
             </ul>
         </div>
         <div class="privacy-section">
             <h2>Data Retention and Deletion</h2>
-            <p>We do not keep personal data about you on our own servers, so there is no account to delete. Local app data is removed when you uninstall the app. To delete advertising data held by Google, use your Google account and device ad settings. If you have any request, email us and we will help.</p>
+            <p>We do not keep personal data about you on our own servers, so there is no account to delete. Local app data is removed when you uninstall the app. Firebase Analytics data is deleted automatically after 14 months; you can ask us to delete the analytics data linked to your app installation by email. To delete advertising data held by Google, use your Google account and device ad settings. If you have any request, email us and we will help.</p>
         </div>
         <div class="privacy-section">
             <h2>Children's Privacy</h2>
